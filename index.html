@@ -97,6 +97,11 @@
   font-family: Inter, Arial, sans-serif;
 }
     </style>
+    <style id="app-element-styles">
+main:has(#app-view:not([style*="display: none"])):has(#app-region-right) {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) !important;
+}
+    </style>
   </head>
   <body class="calcite-mode-light">
     <header class="app-header" id="app-header" hidden>

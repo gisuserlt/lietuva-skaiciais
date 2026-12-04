@@ -3,7 +3,7 @@
   "kind": "app",
   "generatedAt": "2026-12-04T06:44:25.220Z",
   "item": {
-    "title": "Lietuvos savivaldybių rodikliai"
+    "title": "Lietuva skaičiais"
   },
   "map": {
     "type": "webmap",
@@ -141,7 +141,7 @@
       },
       "right": {
         "hidden": false,
-        "width": "67%",
+        "width": "66.6667%",
         "collapsed": false,
         "blocks": [
           {
@@ -154,12 +154,21 @@
     "layoutMode": "docked",
     "widgets": [],
     "interactions": [],
+    "elementStyles": [
+      {
+        "id": "overview-map-third",
+        "selector": "main:has(#app-view:not([style*=\"display: none\"])):has(#app-region-right)",
+        "declarations": {
+          "grid-template-columns": "minmax(0, 1fr) minmax(0, 2fr)"
+        }
+      }
+    ],
     "behaviors": [
       {
         "id": "municipality-dashboard",
         "label": "Vienos savivaldybės statistiniai rodikliai",
-        "bundlePath": "./runtime/behaviors/municipality-dashboard-a2dc70e7d3116873.js",
-        "sourceSha256": "a2dc70e7d311687395fa81d21b347f4979cd5b6ae2ff351e31f9e74b4d0d34c6",
+        "bundlePath": "./runtime/behaviors/municipality-dashboard-b6fc4c40def4dc92.js",
+        "sourceSha256": "b6fc4c40def4dc924a0890f22d54ddfe579dc53f261fccab771f4786c0ac3e5c",
         "modulePaths": [],
         "config": {
           "layerId": "1a23fcf4cea-layer-4"
@@ -173,13 +182,12 @@
           {
             "id": "choose-municipality",
             "trigger": {
-              "type": "feature-click",
-              "layerId": "1a23fcf4cea-layer-4"
+              "type": "map-click"
             },
             "actionId": "choose-from-map"
           }
         ],
-        "installedAt": "2026-12-04T07:59:32.063Z"
+        "installedAt": "2026-12-04T09:45:17.896Z"
       }
     ]
   },

@@ -2,7 +2,7 @@
   "kind": "arcgis-nova-deployable-app",
   "version": "0.1",
   "generatedAt": "2026-12-04T06:44:25.219Z",
-  "title": "Lietuvos savivaldybių rodikliai",
+  "title": "Lietuva skaičiais",
   "authMode": "public",
   "entry": "index.html",
   "sourceAppPath": "outputs/apps/2026-12-04T06-44-25-87b46d69-cee5-4d4f-a994-af5df45d53d1/index.html",
