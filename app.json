@@ -108,9 +108,9 @@
           "accentHover": "#6854AD",
           "accentActive": "#403B70",
           "accentLabel": "#FFFFFF",
-          "chrome": "#FFFFFF",
-          "chromeText": "#24243A",
-          "chromeAccent": "#403B70"
+          "chrome": "#403B70",
+          "chromeText": "#FFFFFF",
+          "chromeAccent": "#FFFFFF"
         },
         "typography": {
           "fontFamily": "Inter, Arial, sans-serif",
@@ -167,8 +167,8 @@
       {
         "id": "municipality-dashboard",
         "label": "Vienos savivaldybės statistiniai rodikliai",
-        "bundlePath": "./runtime/behaviors/municipality-dashboard-b6fc4c40def4dc92.js",
-        "sourceSha256": "b6fc4c40def4dc924a0890f22d54ddfe579dc53f261fccab771f4786c0ac3e5c",
+        "bundlePath": "./runtime/behaviors/municipality-dashboard-8ad4109ef576a4ba.js",
+        "sourceSha256": "8ad4109ef576a4ba48a497732a270848b383b2b83459d8ddfd7cfe9819921437",
         "modulePaths": [],
         "config": {
           "layerId": "1a23fcf4cea-layer-4"
@@ -187,7 +187,7 @@
             "actionId": "choose-from-map"
           }
         ],
-        "installedAt": "2026-12-04T09:45:17.896Z"
+        "installedAt": "2026-12-04T10:39:40.169Z"
       }
     ]
   },
