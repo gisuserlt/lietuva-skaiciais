@@ -1,0 +1,184 @@
+{
+  "operationalLayers": [
+    {
+      "id": "1a23fcf4cea-layer-4",
+      "disablePopup": true,
+      "title": "Lietuvos savivaldybės",
+      "url": "https://services-eu1.arcgis.com/NDrrY0T7kE7A7pU0/arcgis/rest/services/Savivaldybių_ribos/FeatureServer/0",
+      "layerType": "ArcGISFeatureLayer",
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "SAV_PAV",
+                "isEditable": true,
+                "label": "Savivaldybės pavadinimas",
+                "visible": true
+              },
+              {
+                "fieldName": "SAV_KODAS",
+                "isEditable": true,
+                "label": "SAV_KODAS",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "SAV_PAV",
+            "isEditable": true,
+            "label": "Savivaldybės pavadinimas",
+            "visible": true
+          },
+          {
+            "fieldName": "SAV_KODAS",
+            "isEditable": true,
+            "label": "SAV_KODAS",
+            "visible": true
+          }
+        ],
+        "title": "{SAV_PAV}"
+      },
+      "layerDefinition": {
+        "drawingInfo": {
+          "renderer": {
+            "type": "uniqueValue",
+            "field1": "SAV_KODAS",
+            "defaultSymbol": {
+              "type": "esriSFS",
+              "color": [
+                241,
+                239,
+                247,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "color": [
+                  167,
+                  165,
+                  179,
+                  255
+                ],
+                "width": 0.6,
+                "style": "esriSLSSolid"
+              },
+              "style": "esriSFSSolid"
+            },
+            "uniqueValueGroups": [
+              {
+                "classes": [
+                  {
+                    "label": "Pasirinkta savivaldybė",
+                    "symbol": {
+                      "type": "esriSFS",
+                      "color": [
+                        180,
+                        159,
+                        229,
+                        230
+                      ],
+                      "outline": {
+                        "type": "esriSLS",
+                        "color": [
+                          167,
+                          165,
+                          179,
+                          255
+                        ],
+                        "width": 1.2,
+                        "style": "esriSLSSolid"
+                      },
+                      "style": "esriSFSSolid"
+                    },
+                    "values": [
+                      [
+                        "13"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ],
+            "uniqueValueInfos": [
+              {
+                "label": "Pasirinkta savivaldybė",
+                "symbol": {
+                  "type": "esriSFS",
+                  "color": [
+                    180,
+                    159,
+                    229,
+                    230
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      167,
+                      165,
+                      179,
+                      255
+                    ],
+                    "width": 1.2,
+                    "style": "esriSLSSolid"
+                  },
+                  "style": "esriSFSSolid"
+                },
+                "value": "13"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "gray-base-layer",
+        "opacity": 1,
+        "title": "Light Gray Base",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/291da5eab3a0412593b66d384379f89f/resources/styles/root.json"
+      },
+      {
+        "id": "gray-reference-layer",
+        "opacity": 1,
+        "title": "Light Gray Reference",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/1768e8369a214dfab4e2167d5c5f2454/resources/styles/root.json",
+        "isReference": true
+      }
+    ],
+    "title": "Light Gray Canvas"
+  },
+  "authoringApp": "ArcGIS API for JavaScript",
+  "authoringAppVersion": "5.1",
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100
+  },
+  "timeZone": "system",
+  "version": "2.37",
+  "initialState": {
+    "viewpoint": {
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3857,
+          "wkid": 102100
+        },
+        "xmin": 2001637.6597170546,
+        "ymin": 6591852.52667141,
+        "xmax": 3317577.538674299,
+        "ymax": 8201310.594243653
+      },
+      "scale": 9244648.868618,
+      "rotation": 0
+    }
+  }
+}
