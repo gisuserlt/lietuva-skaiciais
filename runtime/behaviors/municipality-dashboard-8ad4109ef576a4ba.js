@@ -11,8 +11,8 @@ export default async function install(app) {
   const input=(label)=>{const x=document.createElement('calcite-select');x.setAttribute('label',label);x.setAttribute('scale','s');x.style.cssText='width:100%;--calcite-color-brand:#7864BD';return x;};
   const option=(value,text)=>{const o=document.createElement('calcite-option');o.value=String(value);o.textContent=text;return o;};
   const grid=el('div',undefined,'display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px');
-  const picker=input('Savivaldybė');
-  const yearSelect=input('Metai');
+  const picker=input('Municpalty');
+  const yearSelect=input('Year');
   yearSelect.style.cssText='flex:1 1 105px;width:105px;min-width:0;max-width:175px;--calcite-color-brand:#7864BD';
   yearSelect.append(option('latest','Naujausi pagal rodiklį'),option('2026','2026 m.'),option('2025','2025 m.'));
   let chosenYear='latest';yearSelect.value=chosenYear;
