@@ -30,7 +30,7 @@ export default async function install(app) {
   selectorRow.append(nav,filters);
   status.style.fontSize='11px';
   controls.replaceChildren(selectorRow,status);
-  const titles={work:'Work',education:'Education',housing:'Housing',other:'Other',residents:'Residents'};
+  const titles={work:'Darbas',education:'Švietimas',housing:'Būstas',other:'Kita',residents:'Gyventojai'};
   const measures=[
     {id:'wage',cat:'work',title:'Vidutinis bruto darbo užmokestis, EUR',dataset:'sd000032',table:'S10R026_M3060315_7_lt',field:'s10r026',selector:"tipas='Bruto'",period:'quarter',unit:'EUR',direction:'desc',precision:0},
     {id:'businesses',cat:'work',title:'Veikiantys ūkio subjektai',dataset:'sd006348',table:'S8R523_M4010112_lt',field:'s8r523',unit:'vnt.',direction:'desc',detail:'Visos darbuotojų skaičiaus grupės'},
